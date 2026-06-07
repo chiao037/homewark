@@ -1,0 +1,442 @@
+
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+*,*::before,*:after{box-sizing: border-box;}
+
+.material-symbols-outlined {
+    padding:0 6px;
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 200,
+  'GRAD' 0,
+  'opsz' 24
+
+}
+.all{
+    font-family:'Noto Sans';
+    color: #404040;
+}
+.all p{
+    line-height: 1.5;
+letter-spacing: 2%;
+}
+.navbar-brand{
+font-size: 36px;
+font-weight: bold;
+}
+.nav-link:hover{
+    color: #fdf7f1;
+    background-color: #24140b;
+    padding: 12px 0 ;
+}
+.ham{
+    padding: 10px 0;
+    background-color: #24140b;
+    color: white;
+    font-size: 12px;
+}
+.ham p{
+    padding-left: 82px;
+}
+.newsss{
+    max-width: 1076px;
+    margin: 80px auto;
+}
+.dateR{
+    display: flex;
+}
+.date{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    padding-bottom: 16px;
+}
+.veiws{
+display: flex;
+align-items: center;
+}
+
+
+h1{
+   font-size: 48px;
+    font-weight: bold;
+    line-height: 1.2;
+letter-spacing: 2%;
+padding-bottom: 16px;
+}
+.b1{
+    font-weight: bold;
+    font-size: 24px;
+    padding-bottom: 16px;
+}
+
+
+.pt .pt1{
+    width: 100%;
+    padding: 40px 0 16px 0 ;
+}
+.t{
+    padding-bottom: 16px;
+}
+.bg{
+    background-color: #fdf7f1;
+    padding: 24px;
+    text-align: center;
+}
+.bg1{
+    padding-bottom: 16px;
+}
+.bg2{
+    font-weight: 700;
+    font-size: 20px;
+}
+h2{
+    font-size: 32px;
+    font-weight: bold;
+    padding: 40px 0 16px 0;
+}
+h3{
+    font-weight: bold;
+    font-size: 24px;
+    padding-bottom: 16px;
+    line-height: 1.5;
+    letter-spacing: 2%;
+}
+a{
+    text-decoration: none;
+    color: #404040;
+}
+a:hover{
+    text-decoration: underline;}
+.w1{
+    padding-bottom: 40px;
+
+}
+
+table{
+    width: 100%;
+    text-align: left;
+     margin-bottom: 24px;
+}
+
+
+thead{
+    background-color: #24140b;
+    color: #fdf7f1;
+}
+
+th{
+    border: 1px solid rgb(226, 223, 223);
+   width: 25%;
+   padding: 12px;
+}
+td{
+    background-color: #fdf7f1;
+padding: 24px 12px;
+border: 1px solid black;
+}
+.line{
+    padding:36px 0;
+    border-top:1px solid black ;
+}
+
+.share{
+    display: flex;
+    justify-content: space-between;
+}
+.icon{
+    padding: 0 4px;
+}
+.shareL{
+    display: flex;
+}
+.shareR{
+    display: flex;
+    align-items: center;
+}
+.shareR .text{
+    padding-right: 8px;
+}
+.footerall{
+    max-width: 1920px;
+  background-color: #fdf7f1;
+  padding: 80px 0 ;
+}
+
+.footertop{
+    padding: 0 150px;
+ margin: 0 auto;
+}
+h4{
+    font-size: 80px;
+   font-weight: bold;
+   line-height: 1.5;
+   letter-spacing: 2%;
+   
+}
+.dis{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    margin-top: 40px;
+}
+.dis1{
+    width: 30%;
+margin: 0px 24px 0px  0px;
+}
+.dis p{
+    margin: 12px 0;
+}
+.dis img{
+    width: 100%;
+}
+.date{
+   display: flex;
+  align-items: center;
+}
+.contactall{
+    max-width: 1920px;
+  background-color: #24140b;
+  padding: 80px 0 ;
+  color: #fdf7f1;
+}
+.footerbt{
+    width: 80%;
+ margin: 0 auto;
+ display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+
+}
+
+.con-icon-bt{
+   margin-top:92px; 
+}
+.con-icon{
+    margin-bottom: 24px;
+}
+.con-icon img{
+    padding-right: 6px;
+}
+.contactL p{
+line-height: 2;
+}
+.mail{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.contactL{
+    flex:1
+}
+.m{
+    display: flex;
+    align-items: center;
+    gap: 8px}
+
+.contactR{
+    flex: 1;
+    padding:0 40px;
+}
+
+.c{
+    width: 100%;
+    height: 64px;
+    background-color: #24140b;
+    border: 1px solid #fdf7f1;
+    color: #fdf7f1;
+    border-radius: 40px;
+    margin-bottom: 28px;
+}
+.textname{
+display: flex;
+gap:24px
+}
+input{
+    padding:0 24px;
+}
+.k{
+     width: 100%;
+    height: 48px;
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 40px;
+}
+.k:hover{
+    background-color:#5f4738;
+color: #fdf7f1;
+text-decoration: none;
+border: none;
+cursor: pointer;
+}
+.c2{
+     width: 100%;
+    height: 136px;
+    background-color: #24140b;
+    border: 1px solid #fdf7f1;
+    color: #fdf7f1;
+    padding:24px;
+    border-radius: 40px;
+    margin-bottom: 28px;
+}
+
+
+
+@media(max-width: 992px){
+    .newsss{
+       margin:52px 12px ;
+    }
+    
+.blog-list{
+    overflow-x:auto;
+    gap: 12px;
+   padding-bottom: 8px;
+   scrollbar-width:none;
+}
+
+.blog-list::-webkit-scrollbar{
+    display: none;
+}
+
+.blog-card{
+    width: 360;
+    min-width: 360px;
+    flex-shrink: 0;
+}
+
+.footertop{
+    padding:0 12px;}
+
+.footerbt{
+flex-direction: column;
+align-items: stretch;
+}
+.contactR{
+    padding:0 0px;
+}
+    .contactL{
+    display: contents;
+}
+.contactL1{
+    order: 1;
+    margin-bottom: 36px;
+}
+.contactR{
+    order: 2;
+}
+.con-icon-bt{
+    order: 3;
+   margin-top: 36px;
+}
+}
+
+@media (max-width: 767px) {
+    p{
+        font-size: 14px;
+    }
+    p .b1{
+        font-size: 18px;
+    }
+    h1{
+        font-size: 28px;}
+.bg1{
+        padding-bottom: 12px;
+    }
+    .bg2{
+        font-size: 16px;
+    }
+    h2{
+        font-size: 24px;
+    }
+    h3{
+        font-size: 18px;
+}
+h4{
+    font-size: 40px;}
+th{
+    font-size: 14px;
+}
+td{
+    font-size: 14px;
+}
+
+.dis1{
+margin: 0px 0px 60px  0px;
+}
+.c{
+    font-size: 14px;
+    height: 48px;
+    margin-bottom: 14px;
+}
+.textname{
+display: block;
+}
+.k{
+    font-size: 14px;
+    height: 48px;
+}
+.c2{
+   font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.blog-list{
+    overflow-x:auto;
+    gap: 12px;
+   padding-bottom: 8px;
+}
+.blog-card{
+    width: 260px;
+    min-width: 260px;
+    flex-shrink: 0;
+}
+}
